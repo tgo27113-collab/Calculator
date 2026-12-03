@@ -254,6 +254,7 @@
             // 
             // talbar
             // 
+            talbar.AutoSize = true;
             talbar.Location = new Point(11, 20);
             talbar.Name = "talbar";
             talbar.Size = new Size(258, 50);
@@ -288,10 +289,12 @@
             Controls.Add(btn8);
             Controls.Add(btn7);
             Icon = (Icon)resources.GetObject("$this.Icon");
+            MaximizeBox = false;
             Name = "Form1";
             Text = "Calculator";
             Click += btn8_Click;
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
