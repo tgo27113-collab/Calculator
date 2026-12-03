@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             btn7 = new Button();
             btn8 = new Button();
             btn9 = new Button();
@@ -53,7 +54,7 @@
             // 
             // btn7
             // 
-            btn7.Location = new Point(161, 154);
+            btn7.Location = new Point(11, 132);
             btn7.Name = "btn7";
             btn7.Size = new Size(60, 50);
             btn7.TabIndex = 0;
@@ -63,7 +64,7 @@
             // 
             // btn8
             // 
-            btn8.Location = new Point(227, 154);
+            btn8.Location = new Point(77, 132);
             btn8.Name = "btn8";
             btn8.Size = new Size(60, 50);
             btn8.TabIndex = 1;
@@ -73,7 +74,7 @@
             // 
             // btn9
             // 
-            btn9.Location = new Point(293, 154);
+            btn9.Location = new Point(143, 132);
             btn9.Name = "btn9";
             btn9.Size = new Size(60, 50);
             btn9.TabIndex = 2;
@@ -83,7 +84,7 @@
             // 
             // btn4
             // 
-            btn4.Location = new Point(161, 210);
+            btn4.Location = new Point(11, 188);
             btn4.Name = "btn4";
             btn4.Size = new Size(60, 50);
             btn4.TabIndex = 3;
@@ -93,7 +94,7 @@
             // 
             // btn5
             // 
-            btn5.Location = new Point(227, 210);
+            btn5.Location = new Point(77, 188);
             btn5.Name = "btn5";
             btn5.Size = new Size(60, 50);
             btn5.TabIndex = 4;
@@ -103,7 +104,7 @@
             // 
             // btn6
             // 
-            btn6.Location = new Point(293, 210);
+            btn6.Location = new Point(143, 188);
             btn6.Name = "btn6";
             btn6.Size = new Size(60, 50);
             btn6.TabIndex = 5;
@@ -113,7 +114,7 @@
             // 
             // btn1
             // 
-            btn1.Location = new Point(161, 266);
+            btn1.Location = new Point(11, 244);
             btn1.Name = "btn1";
             btn1.Size = new Size(60, 50);
             btn1.TabIndex = 6;
@@ -123,7 +124,7 @@
             // 
             // btn2
             // 
-            btn2.Location = new Point(227, 266);
+            btn2.Location = new Point(77, 244);
             btn2.Name = "btn2";
             btn2.Size = new Size(60, 50);
             btn2.TabIndex = 7;
@@ -133,7 +134,7 @@
             // 
             // btn3
             // 
-            btn3.Location = new Point(293, 266);
+            btn3.Location = new Point(143, 244);
             btn3.Name = "btn3";
             btn3.Size = new Size(60, 50);
             btn3.TabIndex = 8;
@@ -143,7 +144,7 @@
             // 
             // btn0
             // 
-            btn0.Location = new Point(227, 322);
+            btn0.Location = new Point(77, 300);
             btn0.Name = "btn0";
             btn0.Size = new Size(60, 50);
             btn0.TabIndex = 9;
@@ -153,7 +154,7 @@
             // 
             // btnAdd
             // 
-            btnAdd.Location = new Point(359, 266);
+            btnAdd.Location = new Point(209, 244);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(60, 50);
             btnAdd.TabIndex = 10;
@@ -163,7 +164,7 @@
             // 
             // btnSubtract
             // 
-            btnSubtract.Location = new Point(359, 210);
+            btnSubtract.Location = new Point(209, 188);
             btnSubtract.Name = "btnSubtract";
             btnSubtract.Size = new Size(60, 50);
             btnSubtract.TabIndex = 11;
@@ -173,7 +174,7 @@
             // 
             // btnMultiply
             // 
-            btnMultiply.Location = new Point(359, 154);
+            btnMultiply.Location = new Point(209, 132);
             btnMultiply.Name = "btnMultiply";
             btnMultiply.Size = new Size(60, 50);
             btnMultiply.TabIndex = 12;
@@ -183,7 +184,7 @@
             // 
             // btnDivide
             // 
-            btnDivide.Location = new Point(359, 98);
+            btnDivide.Location = new Point(209, 76);
             btnDivide.Name = "btnDivide";
             btnDivide.Size = new Size(60, 50);
             btnDivide.TabIndex = 13;
@@ -193,7 +194,7 @@
             // 
             // tentsvv
             // 
-            tentsvv.Location = new Point(359, 322);
+            tentsvv.Location = new Point(209, 300);
             tentsvv.Name = "tentsvv";
             tentsvv.Size = new Size(60, 50);
             tentsvv.TabIndex = 14;
@@ -203,7 +204,7 @@
             // 
             // neehhaalt
             // 
-            neehhaalt.Location = new Point(161, 98);
+            neehhaalt.Location = new Point(11, 76);
             neehhaalt.Name = "neehhaalt";
             neehhaalt.Size = new Size(60, 50);
             neehhaalt.TabIndex = 15;
@@ -213,7 +214,7 @@
             // 
             // haahhaalt
             // 
-            haahhaalt.Location = new Point(227, 98);
+            haahhaalt.Location = new Point(77, 76);
             haahhaalt.Name = "haahhaalt";
             haahhaalt.Size = new Size(60, 50);
             haahhaalt.TabIndex = 16;
@@ -223,7 +224,7 @@
             // 
             // ustgahsvvliin
             // 
-            ustgahsvvliin.Location = new Point(293, 98);
+            ustgahsvvliin.Location = new Point(143, 76);
             ustgahsvvliin.Name = "ustgahsvvliin";
             ustgahsvvliin.Size = new Size(60, 50);
             ustgahsvvliin.TabIndex = 17;
@@ -233,7 +234,7 @@
             // 
             // ustgahbvgd
             // 
-            ustgahbvgd.Location = new Point(161, 322);
+            ustgahbvgd.Location = new Point(11, 300);
             ustgahbvgd.Name = "ustgahbvgd";
             ustgahbvgd.Size = new Size(60, 50);
             ustgahbvgd.TabIndex = 18;
@@ -243,7 +244,7 @@
             // 
             // tseg
             // 
-            tseg.Location = new Point(293, 322);
+            tseg.Location = new Point(143, 300);
             tseg.Name = "tseg";
             tseg.Size = new Size(60, 50);
             tseg.TabIndex = 19;
@@ -253,7 +254,7 @@
             // 
             // talbar
             // 
-            talbar.Location = new Point(161, 42);
+            talbar.Location = new Point(11, 20);
             talbar.Name = "talbar";
             talbar.Size = new Size(258, 50);
             talbar.TabIndex = 20;
@@ -264,7 +265,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(285, 367);
             Controls.Add(talbar);
             Controls.Add(tseg);
             Controls.Add(ustgahbvgd);
@@ -286,8 +287,9 @@
             Controls.Add(btn9);
             Controls.Add(btn8);
             Controls.Add(btn7);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "Form1";
-            Text = "Form1";
+            Text = "Calculator";
             Click += btn8_Click;
             ResumeLayout(false);
         }
